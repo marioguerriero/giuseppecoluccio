@@ -1,0 +1,51 @@
+/* Prevent the slideshow from flashing on load */
+    #slides {
+      display: none
+    }
+
+    /* Center the slideshow */
+    .container {
+        margin: 25px 0;
+        height: 500px;
+    }
+
+    /* Show active item in the pagination */
+    .slidesjs-pagination .active {
+      color:red;
+    }
+    
+    /* Media quires for a responsive layout */
+
+    /* For tablets & smart phones */
+    @media (max-width: 767px) {
+      body {
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      .container {
+        width: 330px;
+        margin: 20%;
+      }
+    }
+
+    /* For smartphones */
+    @media (max-width: 480px) {
+      .container {
+        width: 100%;
+        margin: 60% 0;
+      }
+    }
+
+    /* For smaller displays like laptops */
+    @media (min-width: 250px) and (max-width: 330px) {
+      .container {
+        width: 330px
+      }
+    }
+
+    /* For larger displays */
+    @media (min-width: 1200px) {
+      .container {
+        width: 330px
+      }
+    }

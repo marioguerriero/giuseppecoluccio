@@ -1,0 +1,51 @@
+/* HTML5 and jQuery Super Simple Nav by Todd Motto @toddmotto - toddmotto.com */
+
+/* =============================================================================
+   Navigation Core Styles
+   ========================================================================== */
+   
+.wrapper {max-width:1000px;width:95%;margin:0 0;position:relative;}
+   
+a img {border:none;}
+a {text-decoration:none;}
+.wrapper {max-width:1000px;width:95%;margin:0 0;position:relative;}
+#main p {padding:0;margin:10px 0 0;}
+   
+
+nav {
+    position:absolute;
+    top:50px;
+    background:#FFF;
+    float:left;
+}
+nav ul {
+    text-align:center;
+}
+nav ul li {
+    float:left;
+    margin: 5px;
+    display:inline;
+   -webkit-transition:background 1s ease-out;  
+   -moz-transition:background 1s ease-out;  
+   -o-transition:background 1s ease-out;  
+   transition:background 1s ease-out;
+}
+nav ul li:hover {
+    background:#000000;
+    opacity:0.8;
+}
+nav ul li a {
+    display:block;
+    padding:15px 25px;
+    color:#444;
+    
+   -webkit-transition:color 1s ease-out;  
+   -moz-transition:color 1s ease-out;  
+   -o-transition:color 1s ease-out;  
+   transition:color 1s ease-out;  
+}
+nav ul li a:hover {
+    display:block;
+    padding:15px 25px;
+    color:white;
+}

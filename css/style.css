@@ -1,0 +1,93 @@
+.imageBanner {
+    margin:25px 0 0;
+}
+
+.image {
+    margin:25px 0 0;
+}
+
+/* Text */
+.mainText {
+    font-family: Monotype Corsiva, Times, serif;
+    font-style: italic;
+    font-variant: normal;
+    font-weight: normal;
+    font-size: large;
+    line-height: 120%;
+    word-spacing: normal;
+    letter-spacing: normal;
+    text-decoration: none;
+    text-transform: none;
+    text-align: left;
+    text-indent: 0ex;
+ }
+
+.biographyText {
+    font-weight: normal;
+    font-size: 26;
+    text-decoration: none;
+    text-transform: none;
+    text-align: left;
+    text-indent: 0ex;
+ }
+
+.signature {
+    font-family: Monotype Corsiva, Times, serif;
+    font-style: italic;
+    font-variant: normal;
+    font-weight: bolder;
+    font-size: large;
+    line-height: 100%;
+    word-spacing: normal;
+    letter-spacing: normal;
+    text-decoration: none;
+    text-transform: none;
+    text-align: right;
+    text-indent: 0ex;
+} 
+
+/* Containers */
+.image-container {
+    margin-top: 1%;
+    margin-right: 3%;
+}
+
+/* Media quires for a responsive layout */
+
+/* For tablets & smart phones */
+@media (max-width: 767px) {
+    .image {
+        width: 330px;
+        margin: 20%;
+    }
+    
+    .image-container {
+        margin-top:60%;
+    }
+}
+
+/* For smartphones */
+@media (max-width: 480px) {
+    .image {
+        width: 100%;
+        margin: 60% 0 0 0;
+    }
+    
+    .image-container {
+        margin-top:60%;
+    }
+}
+
+/* For smaller displays like laptops */
+@media (min-width: 250px) and (max-width: 330px) {
+    .image {
+        width: 330px
+    }
+}
+
+/* For larger displays */
+@media (min-width: 1200px) {
+    .image {
+        width: 330px
+    }
+}
