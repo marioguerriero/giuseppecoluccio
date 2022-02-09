@@ -1,3 +1,23 @@
+html {
+    background-color: #191A19;
+}
+
+.g1 {
+    color: white;
+}
+
+.g2 {
+    color: white;
+}
+
+.g3 {
+    color: white;
+}
+
+.cf {
+    color: white;
+}
+
 .imageBanner {
     margin:25px 0 0;
 }
@@ -20,6 +40,7 @@
     text-transform: none;
     text-align: left;
     text-indent: 0ex;
+    color: white;
  }
 
 .biographyText {
@@ -29,6 +50,7 @@
     text-transform: none;
     text-align: left;
     text-indent: 0ex;
+    color: white;
  }
 
 .signature {
@@ -44,7 +66,8 @@
     text-transform: none;
     text-align: right;
     text-indent: 0ex;
-} 
+    color: white;
+}
 
 /* Containers */
 .image-container {
@@ -60,7 +83,7 @@
         width: 330px;
         margin: 20%;
     }
-    
+
     .image-container {
         margin-top:60%;
     }
@@ -72,7 +95,7 @@
         width: 100%;
         margin: 60% 0 0 0;
     }
-    
+
     .image-container {
         margin-top:60%;
     }
