@@ -88,9 +88,13 @@ Gli originali possono restare dove sono: la build scrive solo in `dist/img/`.
 - **JS**: vanilla; la lightbox usa `<dialog>` nativo (focus trap, Esc), frecce
   tastiera, swipe, preload dei vicini; lo slideshow si ferma su hover/focus e
   con `prefers-reduced-motion`.
-- **Font**: Cormorant Garamond self-hosted al posto di *Monotype Corsiva*, che
-  esiste solo su Windows (sul resto dei dispositivi la citazione cadeva su
-  Times). La firma nell'header resta l'immagine originale.
+- **Font**: **Lora** per il testo corrente (citazione, biografia, premi,
+  contatti) — disegnato per la lettura a schermo, x-height ampia, corsivi veri;
+  **Cormorant Garamond** solo per i titoli di pagina, dove la sua eleganza
+  sottile funziona. Entrambi self-hosted (woff2, subset latin) con `preload`,
+  al posto di *Monotype Corsiva* che esiste solo su Windows (sul resto dei
+  dispositivi la citazione cadeva su Times). La firma nell'header resta
+  l'immagine originale.
 - **Accessibilità**: `lang="it"`, skip-link, landmark semantici, focus visibile,
   alt significativi, dialog annunciato (`aria-live`); 0 violazioni axe
   (WCAG 2.1 AA) sulle 4 pagine.

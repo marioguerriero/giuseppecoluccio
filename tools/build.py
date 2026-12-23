@@ -144,6 +144,13 @@ def main() -> int:
         "jsv": jsv,
         "siteName": site["name"],
     }
+    lora_preload = (
+        '<link rel="preload" href="fonts/lora.woff2" as="font" type="font/woff2" crossorigin>'
+    )
+    display_preload = lora_preload + (
+        '\n<link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" '
+        'type="font/woff2" crossorigin>'
+    )
 
     # ---- home -------------------------------------------------------------
     quote_lines = "\n".join(f'\t\t\t<p>{esc(line)}</p>' for line in content["quote"]["lines"])
@@ -180,6 +187,7 @@ def main() -> int:
         nav=nav("Home"),
         content=home,
         head=head,
+        fontPreload=lora_preload,
         scripts="",
         **shared,
     )
@@ -202,6 +210,7 @@ def main() -> int:
         nav=nav("Biografia"),
         content=bio,
         head="",
+        fontPreload=display_preload,
         scripts="",
         **shared,
     )
@@ -216,6 +225,7 @@ def main() -> int:
         nav=nav("Opere"),
         content=opere,
         head="",
+        fontPreload=display_preload,
         scripts="",
         **shared,
     )
@@ -230,6 +240,7 @@ def main() -> int:
         nav=nav("Contatti"),
         content=contatti,
         head="",
+        fontPreload=display_preload,
         scripts="",
         **shared,
     )

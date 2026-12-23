@@ -20,7 +20,6 @@
 			index = (next + slides.length) % slides.length;
 			slides.forEach((slide, i) => {
 				slide.classList.toggle("is-active", i === index);
-				slide.setAttribute("aria-hidden", i === index ? "false" : "true");
 			});
 			dots.forEach((dot, i) => {
 				dot.classList.toggle("is-active", i === index);
