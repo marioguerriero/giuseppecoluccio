@@ -1,0 +1,772 @@
+[
+ {
+  "id": "continuita",
+  "title": "Continuità",
+  "alt": "Continuità",
+  "source": "img/opere/wide/continuita.jpg",
+  "width": 650,
+  "height": 897,
+  "year": null,
+  "technique": "continuita"
+ },
+ {
+  "id": "desolazione",
+  "title": "Desolazione",
+  "alt": "Desolazione",
+  "source": "img/opere/wide/desolazione.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "desolazione"
+ },
+ {
+  "id": "deus",
+  "title": "Deus",
+  "alt": "Deus",
+  "source": "img/opere/wide/deus.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "deus"
+ },
+ {
+  "id": "embrione",
+  "title": "Embrione",
+  "alt": "Embrione",
+  "source": "img/opere/wide/embrione.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "embrione"
+ },
+ {
+  "id": "metamorfosi",
+  "title": "Metamorfosi",
+  "alt": "Metamorfosi",
+  "source": "img/opere/wide/metamorfosi.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "metamorfosi"
+ },
+ {
+  "id": "orgasmo",
+  "title": "Orgasmo",
+  "alt": "Orgasmo",
+  "source": "img/opere/wide/orgasmo.jpg",
+  "width": 896,
+  "height": 650,
+  "year": null,
+  "technique": "orgasmo"
+ },
+ {
+  "id": "olocausto1",
+  "title": "Olocausto n.1",
+  "alt": "Olocausto n.1",
+  "source": "img/opere/wide/olocausto1.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "olocausto1"
+ },
+ {
+  "id": "subitanearisorgenza",
+  "title": "Subitanea risorgenza",
+  "alt": "Subitanea risorgenza",
+  "source": "img/opere/wide/subitanearisorgenza.jpg",
+  "width": 804,
+  "height": 1504,
+  "year": null,
+  "technique": "subitanearisorgenza"
+ },
+ {
+  "id": "creazione",
+  "title": "Creazione",
+  "alt": "Creazione",
+  "source": "img/opere/wide/creazione.jpg",
+  "width": 1449,
+  "height": 1916,
+  "year": null,
+  "technique": "creazione"
+ },
+ {
+  "id": "olocausto2",
+  "title": "Olocausto n.2",
+  "alt": "Olocausto n.2",
+  "source": "img/opere/wide/olocausto2.jpg",
+  "width": 650,
+  "height": 896,
+  "year": null,
+  "technique": "olocausto2"
+ },
+ {
+  "id": "creazione2",
+  "title": "Creazione",
+  "alt": "Creazione",
+  "source": "img/opere/wide/creazione2.jpg",
+  "width": 1510,
+  "height": 2266,
+  "year": null,
+  "technique": "creazione2"
+ },
+ {
+  "id": "quarantine",
+  "title": "Quarantine. The End.",
+  "alt": "Quarantine. The End.",
+  "source": "img/opere/wide/quarantine.png",
+  "width": 686,
+  "height": 849,
+  "year": null,
+  "technique": "quarantine"
+ },
+ {
+  "id": "unexpected-wait",
+  "title": "Unexpected Wait",
+  "alt": "Unexpected Wait",
+  "source": "img/opere/wide/unexpected-wait.png",
+  "width": 649,
+  "height": 849,
+  "year": null,
+  "technique": "unexpected-wait"
+ },
+ {
+  "id": "staircase",
+  "title": "The Staircase",
+  "alt": "The Staircase",
+  "source": "img/opere/wide/staircase.png",
+  "width": 689,
+  "height": 814,
+  "year": null,
+  "technique": "staircase"
+ },
+ {
+  "id": "maya",
+  "title": "Maya",
+  "alt": "Maya",
+  "source": "img/opere/wide/maya.png",
+  "width": 489,
+  "height": 848,
+  "year": null,
+  "technique": "maya"
+ },
+ {
+  "id": "taming",
+  "title": "Taming the Bitch",
+  "alt": "Taming the Bitch",
+  "source": "img/opere/wide/taming.png",
+  "width": 658,
+  "height": 848,
+  "year": null,
+  "technique": "taming"
+ },
+ {
+  "id": "pandemic",
+  "title": "Pandemic number 2",
+  "alt": "Pandemic number 2",
+  "source": "img/opere/wide/pandemic.png",
+  "width": 1268,
+  "height": 1590,
+  "year": null,
+  "technique": "pandemic"
+ },
+ {
+  "id": "monumento",
+  "title": "Monumento in memoria dei caduti sul lavoro",
+  "alt": "Monumento in memoria dei caduti sul lavoro",
+  "source": "img/opere/wide/monumento.png",
+  "width": 844,
+  "height": 845,
+  "year": null,
+  "technique": "monumento"
+ },
+ {
+  "id": "estemporanea",
+  "title": "Extemporaneous figure from life n.4",
+  "alt": "Extemporaneous figure from life n.4",
+  "source": "img/opere/wide/estemporanea.png",
+  "width": 636,
+  "height": 850,
+  "year": null,
+  "technique": "estemporanea"
+ },
+ {
+  "id": "lavoro",
+  "title": "Lavoro in pietra",
+  "alt": "Lavoro in pietra",
+  "source": "img/opere/wide/lavoro.png",
+  "width": 847,
+  "height": 848,
+  "year": null,
+  "technique": "lavoro"
+ },
+ {
+  "id": "marmo",
+  "title": "Lavoro in marmo",
+  "alt": "Lavoro in marmo",
+  "source": "img/opere/wide/marmo.png",
+  "width": 678,
+  "height": 848,
+  "year": null,
+  "technique": "marmo"
+ },
+ {
+  "id": "ladder",
+  "title": "L'uomo sulla scala",
+  "alt": "L'uomo sulla scala",
+  "source": "img/opere/wide/ladder.png",
+  "width": 577,
+  "height": 847,
+  "year": null,
+  "technique": "ladder"
+ },
+ {
+  "id": "aspettando",
+  "title": "Aspettando",
+  "alt": "Aspettando",
+  "source": "img/opere/wide/aspettando.png",
+  "width": 625,
+  "height": 846,
+  "year": null,
+  "technique": "aspettando"
+ },
+ {
+  "id": "abbraccio",
+  "title": "Abbraccio",
+  "alt": "Abbraccio",
+  "source": "img/opere/wide/abbraccio.png",
+  "width": 705,
+  "height": 846,
+  "year": null,
+  "technique": "abbraccio"
+ },
+ {
+  "id": "figurativo",
+  "title": "Studio figurativo",
+  "alt": "Studio figurativo",
+  "source": "img/opere/wide/figurativo.png",
+  "width": 843,
+  "height": 845,
+  "year": null,
+  "technique": "figurativo"
+ },
+ {
+  "id": "figurativo2",
+  "title": "Studio figurativo",
+  "alt": "Studio figurativo",
+  "source": "img/opere/wide/figurativo2.png",
+  "width": 541,
+  "height": 847,
+  "year": null,
+  "technique": "figurativo2"
+ },
+ {
+  "id": "pregnancy",
+  "title": "Celestial Pregnancy",
+  "alt": "Celestial Pregnancy",
+  "source": "img/opere/wide/pregnancy.png",
+  "width": 676,
+  "height": 851,
+  "year": null,
+  "technique": "pregnancy"
+ },
+ {
+  "id": "nascondersi",
+  "title": "Nascondersi",
+  "alt": "Nascondersi",
+  "source": "img/opere/wide/nascondersi.png",
+  "width": 579,
+  "height": 832,
+  "year": null,
+  "technique": "nascondersi"
+ },
+ {
+  "id": "pandemic3",
+  "title": "Pandemic n.3",
+  "alt": "Pandemic n.3",
+  "source": "img/opere/wide/pandemic3.png",
+  "width": 628,
+  "height": 845,
+  "year": null,
+  "technique": "pandemic3"
+ },
+ {
+  "id": "hiding",
+  "title": "She. Hiding.",
+  "alt": "She. Hiding.",
+  "source": "img/opere/wide/hiding.png",
+  "width": 588,
+  "height": 744,
+  "year": null,
+  "technique": "hiding"
+ },
+ {
+  "id": "breast",
+  "title": "Latin American Breast",
+  "alt": "Latin American Breast",
+  "source": "img/opere/wide/breast.png",
+  "width": 659,
+  "height": 844,
+  "year": null,
+  "technique": "breast"
+ },
+ {
+  "id": "aeolus",
+  "title": "Sketch for monument to the god Aeolus",
+  "alt": "Sketch for monument to the god Aeolus",
+  "source": "img/opere/wide/aeolus.png",
+  "width": 768,
+  "height": 845,
+  "year": null,
+  "technique": "aeolus"
+ },
+ {
+  "id": "labirinto",
+  "title": "Labirinto",
+  "alt": "Labirinto",
+  "source": "img/opere/wide/labirinto.png",
+  "width": 627,
+  "height": 848,
+  "year": null,
+  "technique": "labirinto"
+ },
+ {
+  "id": "curtain",
+  "title": "Beyond the Curtain",
+  "alt": "Beyond the Curtain",
+  "source": "img/opere/wide/curtain.png",
+  "width": 673,
+  "height": 847,
+  "year": null,
+  "technique": "curtain"
+ },
+ {
+  "id": "ecstasy",
+  "title": "Ecstasy",
+  "alt": "Ecstasy",
+  "source": "img/opere/wide/ecstasy.png",
+  "width": 652,
+  "height": 847,
+  "year": null,
+  "technique": "ecstasy"
+ },
+ {
+  "id": "sept-11-4-01",
+  "title": "Sept. 11.4.'01",
+  "alt": "Sept. 11.4.'01",
+  "source": "img/opere/wide/Sept. 11.4.'01.jpg",
+  "width": 1013,
+  "height": 1629,
+  "year": null,
+  "technique": "Sept 11 4 '01"
+ },
+ {
+  "id": "minotaur-particular-2",
+  "title": "Minotaur.particular. 2",
+  "alt": "Minotaur.particular. 2",
+  "source": "img/opere/wide/Minotaur.particular. 2.jpg",
+  "width": 1469,
+  "height": 1909,
+  "year": null,
+  "technique": "Minotaur particular 2"
+ },
+ {
+  "id": "small-pomona-clay-cm35",
+  "title": "Small pomona.clay,cm35..",
+  "alt": "Small pomona.clay,cm35..",
+  "source": "img/opere/wide/Small pomona.clay,cm35...jpg",
+  "width": 563,
+  "height": 857,
+  "year": null,
+  "technique": "Small pomona clay,cm35"
+ },
+ {
+  "id": "pathos-steel-bronze-zinc-50-cm",
+  "title": "Pathos. Steel, bronze, zinc. 50 cm",
+  "alt": "Pathos. Steel, bronze, zinc. 50 cm",
+  "source": "img/opere/wide/Pathos. Steel, bronze, zinc. 50 cm.jpg",
+  "width": 1137,
+  "height": 1745,
+  "year": null,
+  "technique": "Pathos Steel, bronze, zinc 50 cm"
+ },
+ {
+  "id": "metamorphic-evolutions-white-marble-cm95-x-80-1",
+  "title": "Metamorphic evolutions. White marble.cm95 x 80. 1",
+  "alt": "Metamorphic evolutions. White marble.cm95 x 80. 1",
+  "source": "img/opere/wide/Metamorphic evolutions. White marble.cm95 x 80. 1.jpg",
+  "width": 1997,
+  "height": 1385,
+  "year": null,
+  "technique": "Metamorphic evolutions White marble cm95 x 80 1"
+ },
+ {
+  "id": "holocaust-acute-fratricidal-exaltations-walnut-wood-steel-brass-100-cm-1",
+  "title": "Holocaust. Acute fratricidal exaltations. walnut wood, steel, brass. 100 cm. 1",
+  "alt": "Holocaust. Acute fratricidal exaltations. walnut wood, steel, brass. 100 cm. 1",
+  "source": "img/opere/wide/Holocaust. Acute fratricidal exaltations. walnut wood, steel, brass. 100 cm. 1.jpg",
+  "width": 1553,
+  "height": 2377,
+  "year": null,
+  "technique": "Holocaust Acute fratricidal exaltations walnut wood, steel, brass 100 cm 1"
+ },
+ {
+  "id": "pendant-geen-guatemalan-marble",
+  "title": "Pendant. Geen Guatemalan marble.",
+  "alt": "Pendant. Geen Guatemalan marble.",
+  "source": "img/opere/wide/Pendant. Geen Guatemalan marble..jpg",
+  "width": 969,
+  "height": 1561,
+  "year": null,
+  "technique": "Pendant Geen Guatemalan marble"
+ },
+ {
+  "id": "pomona-plaster-cm65-1",
+  "title": "Pomona.plaster,cm65 1",
+  "alt": "Pomona.plaster,cm65 1",
+  "source": "img/opere/wide/Pomona.plaster,cm65 1.jpg",
+  "width": 561,
+  "height": 802,
+  "year": null,
+  "technique": "Pomona plaster,cm65 1"
+ },
+ {
+  "id": "sept-11-marble-portugal-rose-c-1-65-2001",
+  "title": "Sept.11.Marble portugal rose. c 1,65.2001",
+  "alt": "Sept.11.Marble portugal rose. c 1,65.2001",
+  "source": "img/opere/wide/Sept.11.Marble portugal rose. c 1,65.2001.jpg",
+  "width": 626,
+  "height": 954,
+  "year": 2001,
+  "technique": "Sept 11 Marble portugal rose c 1,65 2001"
+ },
+ {
+  "id": "incest-walnut-85-cm",
+  "title": "Incest. Walnut. 85 cm",
+  "alt": "Incest. Walnut. 85 cm",
+  "source": "img/opere/wide/Incest. Walnut. 85 cm.jpg",
+  "width": 1021,
+  "height": 1574,
+  "year": null,
+  "technique": "Incest Walnut 85 cm"
+ },
+ {
+  "id": "beyond-the-curtain-statuary-marble-cm80-1",
+  "title": "Beyond the curtain. statuary marble. cm80. 1",
+  "alt": "Beyond the curtain. statuary marble. cm80. 1",
+  "source": "img/opere/wide/Beyond the curtain. statuary marble. cm80. 1.jpg",
+  "width": 1113,
+  "height": 1681,
+  "year": null,
+  "technique": "Beyond the curtain statuary marble cm80 1"
+ },
+ {
+  "id": "pomona-piccolo-bozzetto-6",
+  "title": "Pomona.....piccolo bozzetto        6",
+  "alt": "Pomona.....piccolo bozzetto        6",
+  "source": "img/opere/wide/Pomona.....piccolo bozzetto        6.jpg",
+  "width": 587,
+  "height": 838,
+  "year": null,
+  "technique": "Pomona piccolo bozzetto 6"
+ },
+ {
+  "id": "maternity-plaster-sketch-for-monument-85-cm",
+  "title": "Maternity, plaster sketch for monument, 85 cm",
+  "alt": "Maternity, plaster sketch for monument, 85 cm",
+  "source": "img/opere/wide/Maternity, plaster sketch for monument, 85 cm.jpg",
+  "width": 765,
+  "height": 1505,
+  "year": null,
+  "technique": "Maternity, plaster sketch for monument, 85 cm"
+ },
+ {
+  "id": "beyond-the-curtain-2",
+  "title": "Beyond the curtain. 2",
+  "alt": "Beyond the curtain. 2",
+  "source": "img/opere/wide/Beyond the curtain. 2.jpg",
+  "width": 897,
+  "height": 1457,
+  "year": null,
+  "technique": "Beyond the curtain 2"
+ },
+ {
+  "id": "dying-figure-oil-on-canvas-150-x-75-cm",
+  "title": "Dying figure. oil on canvas. 150 x 75 cm",
+  "alt": "Dying figure. oil on canvas. 150 x 75 cm",
+  "source": "img/opere/wide/Dying figure. oil on canvas. 150 x 75 cm.jpg",
+  "width": 3199,
+  "height": 1919,
+  "year": null,
+  "technique": "Dying figure oil on canvas 150 x 75 cm"
+ },
+ {
+  "id": "hands-carrara-marble-60-cm-1",
+  "title": "Hands. Carrara marble. 60 cm. 1.",
+  "alt": "Hands. Carrara marble. 60 cm. 1.",
+  "source": "img/opere/wide/Hands. Carrara marble. 60 cm. 1..jpg",
+  "width": 1418,
+  "height": 1538,
+  "year": null,
+  "technique": "Hands Carrara marble 60 cm 1"
+ },
+ {
+  "id": "metamorphosis-white-marble-steel-cm90-x-90-1",
+  "title": "Metamorphosis. white marble, steel.cm90 x 90.  1",
+  "alt": "Metamorphosis. white marble, steel.cm90 x 90.  1",
+  "source": "img/opere/wide/Metamorphosis. white marble, steel.cm90 x 90.  1.JPG",
+  "width": 1473,
+  "height": 2057,
+  "year": null,
+  "technique": "Metamorphosis white marble, steel cm90 x 90 1"
+ },
+ {
+  "id": "small-pomona-clay-cm35-1",
+  "title": "Small Pomona.clay,cm35.",
+  "alt": "Small Pomona.clay,cm35.",
+  "source": "img/opere/wide/Small Pomona.clay,cm35..jpg",
+  "width": 1077,
+  "height": 1701,
+  "year": null,
+  "technique": "Small Pomona clay,cm35"
+ },
+ {
+  "id": "small-pomona-clay-cm35-1",
+  "title": "Small Pomona.clay,cm35. 1",
+  "alt": "Small Pomona.clay,cm35. 1",
+  "source": "img/opere/wide/Small Pomona.clay,cm35. 1.jpg",
+  "width": 420,
+  "height": 654,
+  "year": null,
+  "technique": "Small Pomona clay,cm35 1"
+ },
+ {
+  "id": "embryo-carrara-marble-cm58-1",
+  "title": "Embryo.Carrara marble.cm58. 1",
+  "alt": "Embryo.Carrara marble.cm58. 1",
+  "source": "img/opere/wide/Embryo.Carrara marble.cm58. 1.jpg",
+  "width": 1453,
+  "height": 2093,
+  "year": null,
+  "technique": "Embryo Carrara marble cm58 1"
+ },
+ {
+  "id": "metamorphic-evolutions-2",
+  "title": "Metamorphic evolutions. 2",
+  "alt": "Metamorphic evolutions. 2",
+  "source": "img/opere/wide/Metamorphic evolutions. 2.jpg",
+  "width": 2001,
+  "height": 1385,
+  "year": null,
+  "technique": "Metamorphic evolutions 2"
+ },
+ {
+  "id": "small-pomona-clay-cm30",
+  "title": "Small Pomona.clay.cm30.",
+  "alt": "Small Pomona.clay.cm30.",
+  "source": "img/opere/wide/Small Pomona.clay.cm30..jpg",
+  "width": 1049,
+  "height": 1641,
+  "year": null,
+  "technique": "Small Pomona clay cm30"
+ },
+ {
+  "id": "deus-carrara-marble-and-walnut-cm-90",
+  "title": "DEUS.Carrara marble and walnut. cm 90.",
+  "alt": "DEUS.Carrara marble and walnut. cm 90.",
+  "source": "img/opere/wide/DEUS.Carrara marble and walnut. cm 90..jpg",
+  "width": 3471,
+  "height": 3923,
+  "year": null,
+  "technique": "DEUS Carrara marble and walnut cm 90"
+ },
+ {
+  "id": "holocaust-3",
+  "title": "Holocaust  3.",
+  "alt": "Holocaust  3.",
+  "source": "img/opere/wide/Holocaust  3..jpg",
+  "width": 1393,
+  "height": 2053,
+  "year": null,
+  "technique": "Holocaust 3"
+ },
+ {
+  "id": "sept-11",
+  "title": "Sept 11.",
+  "alt": "Sept 11.",
+  "source": "img/opere/wide/Sept 11..jpg",
+  "width": 1000,
+  "height": 1504,
+  "year": null,
+  "technique": "Sept 11"
+ },
+ {
+  "id": "continuity-carrara-marble-and-walnut-wood-cm-80",
+  "title": "Continuity. Carrara marble and walnut wood.cm.80",
+  "alt": "Continuity. Carrara marble and walnut wood.cm.80",
+  "source": "img/opere/wide/Continuity. Carrara marble and walnut wood.cm.80.jpg",
+  "width": 1409,
+  "height": 2193,
+  "year": null,
+  "technique": "Continuity Carrara marble and walnut wood cm 80"
+ },
+ {
+  "id": "lovers-wood-1998",
+  "title": "Lovers.Wood.1998.",
+  "alt": "Lovers.Wood.1998.",
+  "source": "img/opere/wide/Lovers.Wood.1998..jpg",
+  "width": 1409,
+  "height": 2079,
+  "year": 1998,
+  "technique": "Lovers Wood 1998"
+ },
+ {
+  "id": "small-pomona-sitting-clay-cm34",
+  "title": "Small Pomona sitting.clay,cm34",
+  "alt": "Small Pomona sitting.clay,cm34",
+  "source": "img/opere/wide/Small Pomona sitting.clay,cm34.jpg",
+  "width": 1461,
+  "height": 1913,
+  "year": null,
+  "technique": "Small Pomona sitting clay,cm34"
+ },
+ {
+  "id": "metamorphosis-2",
+  "title": "Metamorphosis.  2",
+  "alt": "Metamorphosis.  2",
+  "source": "img/opere/wide/Metamorphosis.  2.jpg",
+  "width": 285,
+  "height": 400,
+  "year": null,
+  "technique": "Metamorphosis 2"
+ },
+ {
+  "id": "atheist-dullness-marble-travertine-steel-70-cm-1",
+  "title": "Atheist dullness. marble, travertine, steel 70 cm. 1",
+  "alt": "Atheist dullness. marble, travertine, steel 70 cm. 1",
+  "source": "img/opere/wide/Atheist dullness. marble, travertine, steel 70 cm. 1.jpg",
+  "width": 1429,
+  "height": 1933,
+  "year": null,
+  "technique": "Atheist dullness marble, travertine, steel 70 cm 1"
+ },
+ {
+  "id": "la-grassa-pomona-2",
+  "title": "LA GRASSA POMONA. 2",
+  "alt": "LA GRASSA POMONA. 2",
+  "source": "img/opere/wide/LA GRASSA POMONA. 2.jpg",
+  "width": 1125,
+  "height": 1741,
+  "year": null,
+  "technique": "LA GRASSA POMONA 2"
+ },
+ {
+  "id": "grande-pomona-gesso-patinato",
+  "title": "GRANDE POMONA. gesso patinato",
+  "alt": "GRANDE POMONA. gesso patinato",
+  "source": "img/opere/wide/GRANDE POMONA. gesso patinato.jpg",
+  "width": 1173,
+  "height": 1434,
+  "year": null,
+  "technique": "GRANDE POMONA gesso patinato"
+ },
+ {
+  "id": "pomona-4-bozzetto-argilla-cm-20circa-91-92",
+  "title": "POMONA. 4 bozzetto argilla,cm 20circa.'91-'92",
+  "alt": "POMONA. 4 bozzetto argilla,cm 20circa.'91-'92",
+  "source": "img/opere/wide/POMONA. 4 bozzetto argilla,cm 20circa.'91-'92.jpg",
+  "width": 1125,
+  "height": 1753,
+  "year": null,
+  "technique": "POMONA 4 bozzetto argilla,cm 20circa '91-'92"
+ },
+ {
+  "id": "alien-figure-wood-cm-90",
+  "title": "Alien figure.Wood,cm 90",
+  "alt": "Alien figure.Wood,cm 90",
+  "source": "img/opere/wide/Alien figure.Wood,cm 90.jpg",
+  "width": 1310,
+  "height": 2018,
+  "year": null,
+  "technique": "Alien figure Wood,cm 90"
+ },
+ {
+  "id": "minotaur-green-guatemalan-marble-brass-cm90-x-90-1",
+  "title": "Minotaur. green Guatemalan marble, brass.cm90 x 90.  1",
+  "alt": "Minotaur. green Guatemalan marble, brass.cm90 x 90.  1",
+  "source": "img/opere/wide/Minotaur. green Guatemalan marble, brass.cm90 x 90.  1.jpg",
+  "width": 1061,
+  "height": 1701,
+  "year": null,
+  "technique": "Minotaur green Guatemalan marble, brass cm90 x 90 1"
+ },
+ {
+  "id": "atheist-dullness-marble-travertine-steel-70-cm-2",
+  "title": "Atheist dullness. marble, travertine, steel 70 cm. 2",
+  "alt": "Atheist dullness. marble, travertine, steel 70 cm. 2",
+  "source": "img/opere/wide/Atheist dullness. marble, travertine, steel 70 cm. 2.jpg",
+  "width": 1429,
+  "height": 1953,
+  "year": null,
+  "technique": "Atheist dullness marble, travertine, steel 70 cm 2"
+ },
+ {
+  "id": "orgasm-carrara-marble-cm48-x-70",
+  "title": "Orgasm, Carrara marble.cm48 x 70.",
+  "alt": "Orgasm, Carrara marble.cm48 x 70.",
+  "source": "img/opere/wide/Orgasm, Carrara marble.cm48 x 70..jpg",
+  "width": 1461,
+  "height": 2109,
+  "year": null,
+  "technique": "Orgasm, Carrara marble cm48 x 70"
+ },
+ {
+  "id": "embryo-2",
+  "title": "Embryo. 2",
+  "alt": "Embryo. 2",
+  "source": "img/opere/wide/Embryo. 2.jpg",
+  "width": 1189,
+  "height": 1670,
+  "year": null,
+  "technique": "Embryo 2"
+ },
+ {
+  "id": "metamorphic-evolutions-particular-3",
+  "title": "Metamorphic evolutions.particular. 3",
+  "alt": "Metamorphic evolutions.particular. 3",
+  "source": "img/opere/wide/Metamorphic evolutions.particular. 3.jpg",
+  "width": 1461,
+  "height": 1865,
+  "year": null,
+  "technique": "Metamorphic evolutions particular 3"
+ },
+ {
+  "id": "holocaust-2",
+  "title": "Holocaust. 2",
+  "alt": "Holocaust. 2",
+  "source": "img/opere/wide/Holocaust. 2.jpg",
+  "width": 1105,
+  "height": 1985,
+  "year": null,
+  "technique": "Holocaust 2"
+ },
+ {
+  "id": "hands-white-carrara-marble-cm-60-2",
+  "title": "Hands. White Carrara marble.cm 60. 2.",
+  "alt": "Hands. White Carrara marble.cm 60. 2.",
+  "source": "img/opere/wide/Hands. White Carrara marble.cm 60. 2..jpg",
+  "width": 1449,
+  "height": 1916,
+  "year": null,
+  "technique": "Hands White Carrara marble cm 60 2"
+ },
+ {
+  "id": "pendant-green-guatemalan-marble-1998",
+  "title": "Pendant. Green Guatemalan marble.1998.",
+  "alt": "Pendant. Green Guatemalan marble.1998.",
+  "source": "img/opere/wide/Pendant. Green Guatemalan marble.1998..jpg",
+  "width": 1139,
+  "height": 1185,
+  "year": 1998,
+  "technique": "Pendant Green Guatemalan marble 1998"
+ }
+]
