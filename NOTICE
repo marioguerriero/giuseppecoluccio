@@ -1,0 +1,16 @@
+Giuseppe Coluccio — sito
+
+Copyright (c) Giuseppe Coluccio. Tutti i diritti riservati.
+
+Le immagini delle opere, i testi (biografia, citazione, mostre e premi) e i
+dati di contatto sono di Giuseppe Coluccio e non possono essere riprodotti,
+ridistribuiti o riutilizzati senza autorizzazione scritta.
+
+Il codice del sito (HTML, CSS, JavaScript, script di build in tools/) è
+pubblicato unicamente per gestire e mantenere questo sito; nessuna licenza
+di riuso viene concessa salvo diverso accordo.
+
+Font inclusi in src/static/fonts/:
+  - Cormorant Garamond — Copyright 2015 the Cormorant Project Authors
+  - Lora — Copyright 2011 The Lora Project Authors
+Entrambi distribuiti con SIL Open Font License 1.1 (OFL-*.txt).

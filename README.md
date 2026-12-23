@@ -20,6 +20,7 @@ src/                     sorgenti del sito nuovo
 tools/
   extract_works.py       (una tantum) opere.html  -> src/works.json
   extract_content.py     (una tantum) testi legacy -> src/content.json
+  strip_metadata.py      (una tantum) rimuove EXIF/GPS/XMP dagli originali
   build_images.py        originali -> dist/img/**/*.webp (ffmpeg)
   build.py               src/ -> dist/
 dist/                    output statico da pubblicare (generato)
@@ -48,9 +49,8 @@ recente.
 ## Pubblicazione
 
 Pubblica la cartella `dist/` su qualsiasi hosting statico (GitHub Pages,
-Netlify, Cloudflare Pages, nginx/Apache, Caddy…). Il vecchio `index.php` +
-`composer.json` servivano solo al buildpack PHP di Heroku e non sono più
-necessari.
+Netlify, Cloudflare Pages, nginx/Apache, Caddy…). I residui Heroku
+(`index.php`, `composer.json`) sono stati rimossi: non servono più a niente.
 
 Per canonical, Open Graph, `sitemap.xml` e `robots.txt`, imposta l'URL pubblico
 in `src/site.json` (`"url": "https://tuo-dominio.it"`) e rifai `./build.sh build`.
@@ -100,6 +100,23 @@ Gli originali possono restare dove sono: la build scrive solo in `dist/img/`.
   (WCAG 2.1 AA) sulle 4 pagine.
 - **HTML**: valido (`html-validate`), niente `<table>` per la griglia, niente
   jQuery né Shadowbox.
+- **SEO**: titoli e description unici per pagina, canonical e Open Graph/Twitter
+  quando `url` è impostato in `src/site.json`, `sitemap.xml`, `robots.txt`,
+  JSON-LD (`Person`, `WebSite`, `ProfilePage`, `CollectionPage` con le 77
+  `VisualArtwork`, `ContactPage`), `rel="me"` verso Instagram, 404 dedicata con
+  `noindex`. Le immagini hanno `alt` descrittivi e i vecchi file non più usati
+  (`home.html`) sono `noindex`.
+- **Metadata**: gli originali sono stati ripuliti da EXIF/GPS/XMP
+  (`tools/strip_metadata.py`, rimozione dei segmenti, pixel identici) — un JPEG
+  conteneva le coordinate esatte dello studio. I WebP generati non hanno
+  metadati.
+
+## Licenze
+
+- Il codice del sito: vedi `NOTICE` (opere e testi sono di Giuseppe Coluccio,
+  tutti i diritti riservati; le immagini non sono libere da riusare).
+- Font: Cormorant Garamond e Lora, SIL Open Font License 1.1 — testi in
+  `src/static/fonts/OFL-*.txt`, copiati anche in `dist/fonts/`.
 
 ## Hosting gratuito (GitHub Pages)
 
