@@ -1,0 +1,25 @@
+<header class="page-head">
+	<h1 class="page-title">Opere</h1>
+	<p class="page-count">{{count}} opere</p>
+</header>
+
+<ul class="gallery">
+{{gallery}}
+</ul>
+
+<dialog class="lightbox" id="lightbox" aria-label="Galleria delle opere">
+	<div class="lightbox__stage">
+		<button class="lightbox__close" type="button" data-lightbox-close aria-label="Chiudi">&times;</button>
+		<div class="lightbox__figure">
+			<img data-lightbox-image alt="" width="800" height="1000" decoding="async" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+		</div>
+		<div class="lightbox__bar">
+			<button class="lightbox__nav" type="button" data-lightbox-prev aria-label="Opera precedente">&larr;</button>
+			<p class="lightbox__meta" aria-live="polite">
+				<span class="lightbox__title" data-lightbox-title></span>
+				<span class="lightbox__counter" data-lightbox-counter></span>
+			</p>
+			<button class="lightbox__nav" type="button" data-lightbox-next aria-label="Opera successiva">&rarr;</button>
+		</div>
+	</div>
+</dialog>

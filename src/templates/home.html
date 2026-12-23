@@ -1,0 +1,35 @@
+<h1 class="sr-only">Giuseppe Coluccio &mdash; Scultura</h1>
+
+<section class="home" aria-label="Benvenuto">
+	<div class="home__media">
+		<div class="slideshow" data-slideshow>
+			<img class="slideshow__img is-active" data-slide
+				src="img/home/opera1-500.webp"
+				srcset="img/home/opera1-500.webp 500w, img/home/opera1-1000.webp 1000w"
+				sizes="(min-width: 820px) 340px, 78vw"
+				width="334" height="500" alt="" fetchpriority="high" decoding="async">
+			<img class="slideshow__img" data-slide
+				src="img/home/opera2-500.webp"
+				srcset="img/home/opera2-500.webp 500w, img/home/opera2-1000.webp 1000w"
+				sizes="(min-width: 820px) 340px, 78vw"
+				width="334" height="500" alt="" loading="lazy" decoding="async">
+			<img class="slideshow__img" data-slide
+				src="img/home/opera3-500.webp"
+				srcset="img/home/opera3-500.webp 500w, img/home/opera3-1000.webp 1000w"
+				sizes="(min-width: 820px) 340px, 78vw"
+				width="334" height="500" alt="" loading="lazy" decoding="async">
+			<div class="slideshow__dots" role="group" aria-label="Seleziona un'opera">
+				<button class="slideshow__dot is-active" type="button" aria-current="true" aria-label="Opera 1"></button>
+				<button class="slideshow__dot" type="button" aria-current="false" aria-label="Opera 2"></button>
+				<button class="slideshow__dot" type="button" aria-current="false" aria-label="Opera 3"></button>
+			</div>
+		</div>
+	</div>
+
+	<figure class="home__quote">
+		<blockquote class="quote">
+{{quoteLines}}
+		</blockquote>
+		<figcaption class="attribution">{{quoteAttribution}}</figcaption>
+	</figure>
+</section>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="author" content="Giuseppe Coluccio">
+<meta name="theme-color" content="#191A19">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+{{fontPreload}}
+<link rel="stylesheet" href="css/style.css?v={{cssv}}">
+{{head}}
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<header class="site-header">
+	<a class="brand" href="index.html" aria-label="Giuseppe Coluccio, torna alla home">
+		<img src="img/firma.webp" width="123" height="40" alt="Firma di Giuseppe Coluccio">
+	</a>
+	<nav class="site-nav" aria-label="Navigazione principale">
+		<ul>
+{{nav}}
+		</ul>
+	</nav>
+</header>
+
+<main id="main" class="page">
+{{content}}
+</main>
+
+<footer class="site-footer">
+	<p>Giuseppe Coluccio &middot; Scultura</p>
+</footer>
+
+<script src="js/site.js?v={{jsv}}" defer></script>
+{{scripts}}
+</body>
+</html>
