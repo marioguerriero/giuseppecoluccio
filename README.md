@@ -100,3 +100,18 @@ Gli originali possono restare dove sono: la build scrive solo in `dist/img/`.
   (WCAG 2.1 AA) sulle 4 pagine.
 - **HTML**: valido (`html-validate`), niente `<table>` per la griglia, niente
   jQuery né Shadowbox.
+
+## Hosting gratuito (GitHub Pages)
+
+Il repo include `.github/workflows/pages.yml`: a ogni push su `main` compila
+le immagini e il sito e pubblica `dist/` su GitHub Pages.
+
+1. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
+2. Settings → Pages → *Custom domain*: inserisci il dominio e crea il record
+   `CNAME` (o i record `A`/`AAAA` per l'apex) indicati da GitHub.
+3. Attendi il certificato HTTPS (automatico) e abilita *Enforce HTTPS*.
+4. Metti l'URL pubblico in `src/site.json` e ripusha, per canonical/sitemap/OG.
+
+Costo: 0 € per l'hosting. Un sito così (13 MB, ~400 KB per visita) resta
+larghissimamente sotto i limiti del piano gratuito (100 GB/mese di banda,
+sito fino a 1 GB).
