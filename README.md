@@ -120,15 +120,72 @@ Gli originali possono restare dove sono: la build scrive solo in `dist/img/`.
 
 ## Hosting gratuito (GitHub Pages)
 
-Il repo include `.github/workflows/pages.yml`: a ogni push su `main` compila
-le immagini e il sito e pubblica `dist/` su GitHub Pages.
+Il sito è già configurato per `https://marioguerriero.github.io/giuseppecoluccio`
+(valore `url` in `src/site.json`). Il repo include
+`.github/workflows/pages.yml`: a ogni push su `main` compila le immagini e il
+sito e pubblica `dist/` su GitHub Pages.
 
-1. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
-2. Settings → Pages → *Custom domain*: inserisci il dominio e crea il record
-   `CNAME` (o i record `A`/`AAAA` per l'apex) indicati da GitHub.
-3. Attendi il certificato HTTPS (automatico) e abilita *Enforce HTTPS*.
-4. Metti l'URL pubblico in `src/site.json` e ripusha, per canonical/sitemap/OG.
+Per andare online:
+
+1. Settings → General → *Danger Zone* → **Make public** (Pages gratuito richiede
+   un repo pubblico).
+2. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
+3. Actions → *Deploy to GitHub Pages* → **Run workflow** (oppure un nuovo push).
+   La prima esecuzione dura 2–4 minuti (rigenera i WebP), le successive ~15 s
+   grazie alla cache di `dist/img`.
+4. Aprire `https://marioguerriero.github.io/giuseppecoluccio/` e verificare che
+   CSS, font e immagini si carichino (tutti i percorsi sono relativi, quindi il
+   sottopercorso funziona).
+
+Se il job di deploy fallisce con `Get Pages site failed` / `NotFound`, manca il
+passo 2 (sorgente non impostata su *GitHub Actions*): impostarla e rilanciare.
 
 Costo: 0 € per l'hosting. Un sito così (13 MB, ~400 KB per visita) resta
 larghissimamente sotto i limiti del piano gratuito (100 GB/mese di banda,
 sito fino a 1 GB).
+
+## Cambiare dominio (quando lo compri)
+
+Tutto dipende da **una sola riga**: `url` in `src/site.json`.
+
+```json
+{
+ "url": "https://www.nuovodominio.it",
+ ...
+}
+```
+
+Da quel valore la build genera automaticamente:
+
+| generato | esempio con `https://www.nuovodominio.it` |
+|---|---|
+| `<link rel="canonical">` su ogni pagina | `https://www.nuovodominio.it/opere.html` |
+| `og:url`, `og:image`, `twitter:image` | `.../img/og.jpg` |
+| `sitemap.xml` (4 URL) | `.../sitemap.xml` |
+| `robots.txt` (`Disallow` + `Sitemap:`) | — |
+| URL delle immagini nel JSON-LD | `.../img/opere/<id>-800.webp` |
+
+Procedura:
+
+1. Modifica `url` in `src/site.json` (dominio **senza** slash finale; con
+   `www.` o senza, purché sia quello che usi davvero).
+2. `./build.sh build` e controlla:
+   `grep canonical dist/index.html` → deve mostrare il nuovo dominio.
+3. Commit + push su `main`: il workflow rifà la build e ripubblica.
+4. GitHub → Settings → Pages → **Custom domain**: inserisci lo stesso dominio e
+   salva. GitHub mostra i record DNS da creare:
+   - dominio con `www` (consigliato): `CNAME www → marioguerriero.github.io`
+   - dominio "apex" (`nuovodominio.it`): i 4 record `A`
+     `185.199.108.153`, `.109.153`, `.110.153`, `.111.153` (più gli `AAAA`
+     indicati da GitHub)
+5. Attendi *DNS check successful*, poi abilita **Enforce HTTPS**.
+6. Il vecchio indirizzo `*.github.io` reindirizza automaticamente al dominio
+   personalizzato; non serve toccare altro nel codice.
+
+Note:
+
+- `dist/` è generato e non va committato: si modifica solo `src/`.
+- `home.html` (redirect) e `404.html` usano percorsi relativi e non richiedono
+  modifiche.
+- Se in futuro togli il dominio personalizzato, ricordati di rimettere `url` a
+  `https://marioguerriero.github.io/giuseppecoluccio`.

@@ -17,6 +17,7 @@ import os
 import re
 import shutil
 import sys
+from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
@@ -150,6 +151,7 @@ def main() -> int:
     cssv = version(os.path.join(DIST, "css", "style.css"))
     jsv = version(os.path.join(DIST, "js", "site.js"))
     base_url = site.get("url", "").rstrip("/")
+    base_path = urlparse(base_url).path.rstrip("/") if base_url else ""
     instagram = site.get("instagram", "")
 
     shared = {"cssv": cssv, "jsv": jsv, "siteName": site["name"]}
@@ -388,7 +390,8 @@ def main() -> int:
             )
         with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as fh:
             fh.write(
-                "User-agent: *\nAllow: /\nDisallow: /home.html\n"
+                "User-agent: *\nAllow: /\n"
+                f"Disallow: {base_path}/home.html\n"
                 f"Sitemap: {base_url}/sitemap.xml\n"
             )
 
