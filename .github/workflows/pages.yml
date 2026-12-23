@@ -30,7 +30,15 @@ jobs:
           path: dist/img
           key: img-${{ hashFiles('img/opere/wide/**', 'img/*.jpg', 'img/*.png') }}
 
-      - name: Build images (ffmpeg + libwebp are preinstalled on the runner)
+      # Guarantees an ffmpeg with libwebp even if the runner image changes.
+      - name: Ensure ffmpeg with WebP support
+        run: |
+          if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libwebp; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libwebp
+
+      - name: Build images
         run: python3 tools/build_images.py
 
       - name: Build site
